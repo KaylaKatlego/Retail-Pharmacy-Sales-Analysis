@@ -41,6 +41,4 @@ The offline dashboard and dataset are included in the full project archive.
 | 03 · Data processing | Databricks notebook using Python, PySpark and SQL views |
 | [04 · Project presentation](4.%20Project%20Presentation/SUBMISSION.md) | Findings, recommendations, dashboard and supporting tables |
 
-## Reproducibility
 
-The Databricks notebook reads the ten extracted CSVs from `/Volumes/pharmacy/retail/source`. It checks the row counts, creates missing Delta tables and runs the SQL views in sequence. The final validation checks cover transaction integrity and both report reconciliations.
